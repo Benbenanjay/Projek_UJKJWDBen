@@ -1,0 +1,26 @@
+[
+    {
+        "kode_buku": "B-001",
+        "judul_buku": "Negeri 5 Menara",
+        "kategori": "Novel",
+        "penerbit": "Ahmad Fuadi",
+        "harga": "150.000",
+        "no": 1
+    },
+    {
+        "kode_buku": "B-002",
+        "judul_buku": "Naruto",
+        "kategori": "Komik",
+        "penerbit": "Masashi Kishimoto",
+        "harga": "150.000",
+        "no": 2
+    },
+    {
+        "kode_buku": "B-003",
+        "judul_buku": "Bahasa Indonesia Kelas 5",
+        "kategori": "Buku Pelajaran",
+        "penerbit": "Pemerintah",
+        "harga": "50.000",
+        "no": 3
+    }
+]
